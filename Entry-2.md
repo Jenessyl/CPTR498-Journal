@@ -1,12 +1,15 @@
-# Entry [] – January 23, 2026
+# Entry 2 - April 10, 2026
 
 **Author: Jenessy Jane Lustre**
-- **Git-visible accomplishments since last meeting (4HR):**
-  - Text
-<br/><br/>
-- **Work in progress since last meeting not yet on Git (1HR):**
-  - Text
-<br/><br/>
-- **Things I will do before the next meeting (or the meeting after
-that):**
-  - Text
+
+**Git-visible accomplishments since last meeting:**
+
+- Edited Loci-search draft. Removed unecessary changes
+
+**Work in progress since last meeting not yet on Git:**
+
+- NA
+
+**Things I will do before the next meeting (or the meeting after that):**
+
+- Talk with Andrew about starting to merge front-end features.
